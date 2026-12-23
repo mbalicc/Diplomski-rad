@@ -26,8 +26,7 @@ Testiranja su provedena pomoću alata `pgbench` (TPC-B profil, `Scale Factor 50`
 │   └── generate_resource_plots.py# Generisanje CPU i RAM grafikona
 ├── results/                      # Prikupljeni CSV rezultati i statistika resursa
 ├── plots/                        # Generisani grafikoni (300 DPI PNG)
-├── requirements.txt              # Python zavisnosti za generisanje grafikona
-└── LICENSE                       # MIT licenca
+└── requirements.txt              # Python zavisnosti za generisanje grafikona
 ```
 
 ## Testno okruženje i preduslovi
